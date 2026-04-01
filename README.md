@@ -1,5 +1,7 @@
 # NLP Insurance Intelligence
 
+[![Démo NLP Insurance Intelligence](https://img.youtube.com/vi/5UQVF2b2xSI/maxresdefault.jpg)](https://youtu.be/5UQVF2b2xSI)
+
 ## Key Features
 
 - **Dashboard:** Interactive overview of the review corpus: rating distribution, sentiment by insurer and product, volume over time, review length distribution, topic analysis, and a filterable review browser (by sentiment, stars, keyword).
